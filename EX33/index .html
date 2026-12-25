@@ -1,24 +1,23 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Adding and Removing Elements</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise 3 - Changing Content</title>
 </head>
 <body>
 
-    <h1>My Favorite Subjects</h1>
+    <h1 id="heading">Welcome to JavaScript</h1>
 
-    <ul id="myList">
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-    </ul>
+    <p id="paragraph">This is the original paragraph.</p>
 
-    <button onclick="addItem()">Add Item</button>
+    <div id="content">
+        <p>Original HTML content.</p>
+    </div>
 
-    <button onclick="removeItem()">Remove Last Item</button>
+    <button onclick="changeContent()">Change Content</button>
 
     <script src="script.js"></script>
-
 </body>
 </html>
