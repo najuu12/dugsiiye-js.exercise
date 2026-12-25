@@ -1,24 +1,18 @@
 
-// Function to add a new item
-function addItem() {
+function changeContent() {
 
-    let list = document.querySelector("#myList");
+    // Change heading text
+    document.getElementById("heading").textContent =
+        "JavaScript Content Changed!";
 
-    let newItem = document.createElement("li");
+    // Change paragraph text
+    document.getElementById("paragraph").textContent =
+        "The paragraph has been updated successfully.";
 
-    newItem.textContent = "Python";
-
-    list.appendChild(newItem);
+    // Change HTML content
+    document.getElementById("content").innerHTML =
+        "<h2>New HTML Content</h2><p>This content was added using JavaScript.</p>";
 }
 
 
-// Function to remove the last item
-function removeItem() {
-
-    let list = document.querySelector("#myList");
-
-    if (list.lastElementChild) {
-        list.removeChild(list.lastElementChild);
-    }
-
-}
+   
